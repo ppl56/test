@@ -1,0 +1,6 @@
+tool: AC5
+fileName: 'GD32103C_START.map'
+elfName: 'GD32103C_START.axf'
+compilerName: 'ARM Compiler'
+compilerFullName: 'Component: ARM Compiler 5.06 update 6 (build 750)'
+compilerPath: 'C:\Keil_v5\ARM\ARMCC\bin\armcc.exe'

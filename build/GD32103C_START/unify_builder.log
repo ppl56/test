@@ -1,0 +1,11 @@
+[2025-09-05 09:11:24]	[done]
+	build successfully !
+
+[2025-09-05 09:13:04]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'e:\GD32_workplace\uc3000-saoma\GD32103C_START_Demo_Suites\Projects\01_GPIO_Running_LED\banzi.c': source file has been changed.
+
+[2025-09-05 09:13:04]	[done]
+	build successfully !
+

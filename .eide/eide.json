@@ -1,0 +1,329 @@
+{
+  "name": "GD32103C_START",
+  "type": "ARM",
+  "dependenceList": [],
+  "srcDirs": [],
+  "virtualFolder": {
+    "name": "<virtual_root>",
+    "files": [],
+    "folders": [
+      {
+        "name": "Application",
+        "files": [
+          {
+            "path": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/main.c"
+          },
+          {
+            "path": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/gd32f10x_it.c"
+          },
+          {
+            "path": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/systick.c"
+          },
+          {
+            "path": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/banzi.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "CMSIS",
+        "files": [
+          {
+            "path": "../GD32F10x_Firmware_Library/CMSIS/GD/GD32F10x/Source/system_gd32f10x.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "GD32F10x_Peripherals",
+        "files": [
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_adc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_bkp.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_can.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_crc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_dac.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_dbg.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_dma.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_enet.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_exmc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_exti.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_fmc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_fwdgt.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_gpio.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_i2c.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_misc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_pmu.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_rcu.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_rtc.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_sdio.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_spi.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_timer.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_usart.c"
+          },
+          {
+            "path": "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Source/gd32f10x_wwdgt.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "GD32F10x_START",
+        "files": [
+          {
+            "path": "../GD32103C_START_Demo_Suites/Utilities/gd32f103c_start.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "Startup",
+        "files": [
+          {
+            "path": "../GD32F10x_Firmware_Library/CMSIS/GD/GD32F10x/Source/ARM/startup_gd32f10x_hd.s"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "Doc",
+        "files": [
+          {
+            "path": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/readme.txt"
+          }
+        ],
+        "folders": []
+      }
+    ]
+  },
+  "outDir": "build",
+  "deviceName": null,
+  "packDir": null,
+  "miscInfo": {
+    "uid": "2f759eb96c20caa1d89fbef0b2d16e97"
+  },
+  "targets": {
+    "GD32103C_START": {
+      "excludeList": [],
+      "toolchain": "AC5",
+      "compileConfig": {
+        "cpuType": "Cortex-M3",
+        "archExtensions": "",
+        "floatingPointHardware": "none",
+        "scatterFilePath": "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/MDK-ARM/output/GD32103B_START.sct",
+        "useCustomScatterFile": false,
+        "storageLayout": {
+          "RAM": [
+            {
+              "tag": "RAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x20000000",
+                "size": "0xc000"
+              },
+              "isChecked": true,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            }
+          ],
+          "ROM": [
+            {
+              "tag": "ROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "IROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x8000000",
+                "size": "0x40000"
+              },
+              "isChecked": true,
+              "isStartup": true
+            },
+            {
+              "tag": "IROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            }
+          ]
+        },
+        "options": "null"
+      },
+      "uploader": "JLink",
+      "uploadConfig": {
+        "bin": "",
+        "baseAddr": "",
+        "cpuInfo": {
+          "vendor": "null",
+          "cpuName": "null"
+        },
+        "proType": 1,
+        "speed": 8000,
+        "otherCmds": ""
+      },
+      "uploadConfigMap": {},
+      "custom_dep": {
+        "name": "default",
+        "incList": [
+          "../GD32F10x_Firmware_Library/GD32F10x_standard_peripheral/Include",
+          "../GD32F10x_Firmware_Library/CMSIS/GD/GD32F10x/Include",
+          "../GD32103C_START_Demo_Suites/Utilities",
+          "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED",
+          "../GD32F10x_Firmware_Library/CMSIS",
+          "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/ins",
+          "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/HMI_DRIVE/ins",
+          ".cmsis/include",
+          "../GD32103C_START_Demo_Suites/Projects/01_GPIO_Running_LED/MDK-ARM/RTE/_GD32103C_START"
+        ],
+        "libList": [],
+        "defineList": [
+          "USE_STDPERIPH_DRIVER",
+          "GD32F10X_HD"
+        ]
+      },
+      "builderOptions": {
+        "AC5": {
+          "version": 4,
+          "beforeBuildTasks": [],
+          "afterBuildTasks": [],
+          "global": {
+            "use-microLIB": true,
+            "output-debug-info": "enable"
+          },
+          "c/cpp-compiler": {
+            "optimization": "level-0",
+            "one-elf-section-per-function": true,
+            "c99-mode": true,
+            "C_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "CXX_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "warnings": "all-warnings"
+          },
+          "asm-compiler": {},
+          "linker": {
+            "$outputTaskExcludes": [
+              ".bin"
+            ],
+            "output-format": "elf",
+            "xo-base": "",
+            "ro-base": "0x08000000",
+            "rw-base": "0x20000000"
+          }
+        }
+      }
+    }
+  },
+  "version": "3.6"
+}
